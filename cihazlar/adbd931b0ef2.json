@@ -2,13 +2,21 @@
  "bicim": 1,
  "kimlik": "adbd931b0ef2",
  "ad": "AB03400-1229",
- "surum": "1.41.0",
+ "surum": "1.45.20",
  "isletim_sistemi": "Windows-11-10.0.26100-SP0",
  "bilgisayar_izinleri": {},
- "son_gorulme": "2026-12-08T15:08:49",
- "guvenlik_sira": 0,
+ "son_gorulme": "2026-12-08T15:12:33",
+ "guvenlik_sira": 1793120388,
  "super_admin": false,
  "kullanicilar": [
+  {
+   "ad": "Ali",
+   "rol": "kullanici",
+   "aktif": true,
+   "son_giris": "",
+   "gecici_sifre": true,
+   "izinler": {}
+  },
   {
    "ad": "Misafir",
    "rol": "kullanici",
