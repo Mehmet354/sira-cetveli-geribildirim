@@ -1,0 +1,69 @@
+{
+ "bicim": 1,
+ "kimlik": "adbd931b0ef2",
+ "ad": "AB03400-1229",
+ "surum": "1.45.20",
+ "oneriler": [
+  {
+   "yazim": "BANKASI Sarıyer Şubesi İBAN",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "HAKİM",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "KATİP",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "DAVACI",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "DAVALI",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "DAVA",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "YAZILDIĞI TARİH",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "GEREĞİ DÜŞÜNÜLDÜ",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "HÜKÜM",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  },
+  {
+   "yazim": "iBAN",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-09T08:35:23"
+  }
+ ],
+ "takyidat": []
+}
