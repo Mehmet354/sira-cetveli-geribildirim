@@ -278,6 +278,15 @@
    "alan": null,
    "kaynak": "tanimadi",
    "zaman": "2026-12-18T12:50:05"
+  },
+  {
+   "yazim": "BORÇ MİKTARI",
+   "alan": "BORC_MIKTARI",
+   "kaynak": "elle_duzeltme",
+   "zaman": "2026-12-18T12:57:39",
+   "deger": "28,739,45",
+   "sozlukte": "BORC_MIKTARI",
+   "ekran": "a16a59389732611c"
   }
  ],
  "takyidat": []
