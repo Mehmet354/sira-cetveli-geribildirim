@@ -5,6 +5,12 @@
  "surum": "1.45.20",
  "oneriler": [
   {
+   "yazim": "TAKİP AÇILIŞ",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-18T14:20:18"
+  },
+  {
    "yazim": "Araç Bilgileri",
    "alan": null,
    "kaynak": "tanimadi",
@@ -290,9 +296,11 @@
   },
   {
    "yazim": "TAKİP AÇILIŞ",
-   "alan": null,
-   "kaynak": "tanimadi",
-   "zaman": "2026-12-18T14:20:18"
+   "alan": "TAKIP_TARIHI",
+   "kaynak": "elle_atama",
+   "zaman": "2026-12-18T14:23:31",
+   "deger": "02/10/2026",
+   "ekran": "84c7909ea23acb67"
   }
  ],
  "takyidat": []
