@@ -2,7 +2,7 @@
  "bicim": 1,
  "kimlik": "d106d1cf23d0",
  "ad": "DESKTOP-JU5GMI0",
- "surum": "1.45.18",
+ "surum": "1.45.20",
  "oneriler": [
   {
    "yazim": "Alacak kalemi",
@@ -599,6 +599,36 @@
    "alan": null,
    "kaynak": "tanimadi",
    "zaman": "2026-11-11T17:44:42"
+  },
+  {
+   "yazim": "EMLAK VERGİSİ",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-19T14:53:40"
+  },
+  {
+   "yazim": "TAPU SATIM HARCI",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-19T14:53:40"
+  },
+  {
+   "yazim": "KALAN MEBLAĞ",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-19T14:53:40"
+  },
+  {
+   "yazim": "YAPILAN MASRAF MİKTARI",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-19T14:53:40"
+  },
+  {
+   "yazim": "Şube Adı",
+   "alan": null,
+   "kaynak": "tanimadi",
+   "zaman": "2026-12-19T14:53:40"
   }
  ],
  "takyidat": []
